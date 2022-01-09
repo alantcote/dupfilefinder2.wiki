@@ -1,8 +1,8 @@
 # Stuff that needs to be done
 
 * Get it under continuous integration.
-* Produce usable binary distributions.
-* Make sure the Maven build works.
+* [DONE] Produce usable binary distributions.
+* [DONE] Make sure the Maven build works.
 * Provide a window title.
 * Provide Help>About.
 * Provide Help>Usage.

@@ -1,8 +1,6 @@
-# Backlog
-
-* [DONE] Write some tests.
 * Get it under continuous integration. Waiting on availability of released versions of dependencies.
 * Path-centric tree view.
+* [DONE] Write some tests.
 * [DONE] Produce usable binary distributions.
 * [DONE] Make sure the Maven build works.
 * [DONE] Provide a window title.

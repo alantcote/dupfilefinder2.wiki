@@ -1,4 +1,5 @@
-* Get it under continuous integration. Waiting on availability of released versions of dependencies.
+* Make a prerelease.
+* Get the code under continuous integration. Waiting on availability of Maven Central-released versions of dependencies.
 * Path-centric tree view.
 * [DONE] Write some tests.
 * [DONE] Produce usable binary distributions.

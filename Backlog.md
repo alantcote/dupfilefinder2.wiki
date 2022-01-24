@@ -3,6 +3,7 @@
     * Cancel the phase (if any).
     * Cancel the scan (if any).
     * Close the program.
+* Allow multiple selections to be deleted in one go in the duplicates dialog.
 * The group by size phase should shuffle the file sizes before output, to distribute them fairly evenly throughout the collection.
 * Path-centric tree view.
 * [DONE] Write some tests.

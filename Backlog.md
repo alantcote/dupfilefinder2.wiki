@@ -1,4 +1,8 @@
-* Get the code under continuous integration. Waiting on availability of Maven Central-released versions of dependencies.
+* Display stack traces in the GUI. Could build on [the Alert class](https://openjfx.io/javadoc/17/javafx.controls/javafx/scene/control/Alert.html). There should be a message in there about potential impact severity. Choices of how to respond might include:
+    * Ignore the problem and continue.
+    * Cancel the phase (if any).
+    * Cancel the scan (if any).
+    * Close the program.
 * Path-centric tree view.
 * [DONE] Write some tests.
 * [DONE] Produce usable binary distributions.

@@ -1,5 +1,4 @@
 * Allow multiple selections to be deleted in one go in the duplicates dialog.
-* Path-centric tree view.
 * [DONE] Write some tests.
 * [DONE] Produce usable binary distributions.
 * [DONE] Make sure the Maven build works.
@@ -14,3 +13,4 @@
     * Cancel the scan (if any).
     * Close the program.
 * [DONE 2022/01/24] The group by size phase should shuffle the file sizes before output, to distribute them fairly evenly throughout the collection.
+* [DONE 2022/01/27] Path-centric tree view.
